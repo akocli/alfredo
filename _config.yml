@@ -1,0 +1,5 @@
+collections:
+  blog:
+    output: false
+  projects:
+    output: false

@@ -1,0 +1,26 @@
+media:
+  input: uploads
+  output: /uploads
+content:
+  - name: blog
+    label: Blog
+    type: collection
+    path: _blog
+    filename: "{year}-{month}-{day}-{primary}.md"
+    subfolders: false
+    fields:
+      - {name: title, label: Title, type: string, required: true}
+      - {name: label, label: Category, type: string}
+      - {name: body, label: Body, type: rich-text}
+      - {name: attachment, label: Download, type: file}
+  - name: projects
+    label: Projects
+    type: collection
+    path: _projects
+    filename: "{year}-{month}-{day}-{primary}.md"
+    subfolders: false
+    fields:
+      - {name: title, label: Title, type: string, required: true}
+      - {name: label, label: Category, type: string}
+      - {name: body, label: Body, type: rich-text}
+      - {name: attachment, label: Download, type: file}
